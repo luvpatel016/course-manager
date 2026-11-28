@@ -1,4 +1,4 @@
-﻿# Course Manager
+﻿# Course Manager | Built using Java
 
 A console-based Java application for managing college courses, assignments, and grades.
 
